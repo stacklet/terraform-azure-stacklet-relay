@@ -9,11 +9,13 @@ The values under "Stacklet provided values" in `main.tf` identify the Stacklet
 deployment the relay sends events to. A real deployment hands them to the
 customer in a generated copy of that file.
 
-`main.tf` differs from the file a customer applies in two ways, both explained
-in comments where they occur. Its `source` is a relative path rather than the
-registry address with a pinned `version`, which
-[Versioning](../../README.md#versioning) covers. Its providers set no
-`subscription_id`, so they read `ARM_SUBSCRIPTION_ID` from the environment.
+`main.tf` differs from the file a customer applies in three ways, each
+explained in a comment where it occurs. Its `source` is a relative path rather
+than the registry address with a pinned `version`, which
+[Versioning](../../README.md#versioning) covers. Its `azurerm` provider sets no
+`subscription_id`, so it reads `ARM_SUBSCRIPTION_ID` from the environment. It
+declares no `azapi` provider at all, leaving the version to the module's own
+`required_providers`.
 
 <!-- BEGIN_TF_DOCS -->
 ## Requirements

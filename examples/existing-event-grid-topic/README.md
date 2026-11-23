@@ -16,7 +16,7 @@ own Terraform, add the identity there too. See
 [Bring your own system topic](../../README.md#bring-your-own-system-topic) for
 the full set of consequences.
 
-Everything else matches the [default example](../default), including the two
+Everything else matches the [default example](../default), including the three
 ways this file differs from what a customer applies.
 
 <!-- BEGIN_TF_DOCS -->
