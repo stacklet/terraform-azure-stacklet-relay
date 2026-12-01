@@ -53,6 +53,12 @@ The module is published to the
 Set `source` to the registry address and pin `version` to a release, then fill
 in the inputs. See [Versioning](#versioning) for the constraint to pin with.
 
+[`create-event-grid-topic`](examples/create-event-grid-topic) and
+[`existing-event-grid-topic`](examples/existing-event-grid-topic) are working
+root modules for the two onboarding shapes. Start from the first, which is the
+path Stacklet documents; take the second only where the subscription already
+has a system topic. The registry lists them alongside this page.
+
 ### Standalone deployment
 
 The common case, deploying the relay directly into a single subscription:
