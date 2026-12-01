@@ -1,4 +1,4 @@
-# Copyright 2024 Stacklet
+# Copyright 2026 Stacklet
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -52,13 +52,16 @@ module "azure_relay" {
   # Versioning in the module README.
   source = "../.."
 
-  prefix                  = "example"
-  resource_group_location = "East US"
+  prefix                  = "example" # <- replace
+  resource_group_location = "East US" # <- replace
 
-  event_grid_topic_name           = "example-topic"
-  event_grid_topic_resource_group = "example-topic-rg"
+  # Both are placeholders. There is no default to fall back on: the module
+  # looks the topic up by exactly these two values.
+  event_grid_topic_name           = "example-topic"    # <- replace
+  event_grid_topic_resource_group = "example-topic-rg" # <- replace
 
-  # Stacklet provided values
+  # Stacklet provided values. Replace this whole block with the one Stacklet
+  # generates for your deployment rather than editing the values by hand.
   aws_target_partition = "aws"
   aws_target_account   = "123456789012"
   aws_target_region    = "us-east-1"

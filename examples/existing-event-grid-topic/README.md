@@ -6,18 +6,20 @@ already exists, whatever created it, the module attaches to it rather than
 creating a second.
 
 `event_grid_topic_name` and `event_grid_topic_resource_group` are required
-together, and both values in `main.tf` are placeholders. Replace them with the
-name of the topic the subscription already has and the resource group holding
-it. Omit both instead and the module creates the topic, which is the
-[default example](../default). Supplying a topic needs credentials that can
-write to it, because the module adds a system-assigned identity, and a later
-`terraform destroy` leaves that identity behind. If you manage the topic in your
-own Terraform, add the identity there too. See
+together, and both values in `main.tf` are placeholders marked `# <- replace`.
+Put in the name of the topic the subscription already has and the resource group
+holding it. Omit both instead and the module creates the topic, which is the
+[create-event-grid-topic example](../create-event-grid-topic). Supplying a topic
+needs credentials that can write to it, because the module adds a
+system-assigned identity, and a later `terraform destroy` leaves that identity
+behind. If you manage the topic in your own Terraform, add the identity there
+too. See
 [Bring your own system topic](../../README.md#bring-your-own-system-topic) for
 the full set of consequences.
 
-Everything else matches the [default example](../default), including the three
-ways this file differs from what a customer applies.
+Everything else matches the
+[create-event-grid-topic example](../create-event-grid-topic), including the
+three ways this file differs from what a customer applies.
 
 <!-- BEGIN_TF_DOCS -->
 ## Requirements

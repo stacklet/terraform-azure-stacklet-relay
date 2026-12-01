@@ -1,12 +1,13 @@
-# Default
+# Create the Event Grid system topic
 
 The onboarding path Stacklet documents. The module creates an Event Grid
 Subscription System Topic for the subscription it runs against, along with
 everything else listed under Overview in the
 [module README](../../README.md).
 
-The values under "Stacklet provided values" in `main.tf` identify the Stacklet
-deployment the relay sends events to. A real deployment hands them to the
+Every value a deployment has to choose is marked `# <- replace` in `main.tf`.
+The block under "Stacklet provided values" is not: those identify the Stacklet
+deployment the relay sends events to, and a real deployment hands them to the
 customer in a generated copy of that file.
 
 `main.tf` differs from the file a customer applies in three ways, each

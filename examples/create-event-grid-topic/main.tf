@@ -1,4 +1,4 @@
-# Copyright 2024 Stacklet
+# Copyright 2026 Stacklet
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -52,10 +52,11 @@ module "azure_relay" {
   # Versioning in the module README.
   source = "../.."
 
-  prefix                  = "example"
-  resource_group_location = "East US"
+  prefix                  = "example" # <- replace
+  resource_group_location = "East US" # <- replace
 
-  # Stacklet provided values
+  # Stacklet provided values. Replace this whole block with the one Stacklet
+  # generates for your deployment rather than editing the values by hand.
   aws_target_partition = "aws"
   aws_target_account   = "123456789012"
   aws_target_region    = "us-east-1"
