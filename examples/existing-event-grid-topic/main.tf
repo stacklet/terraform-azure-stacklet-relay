@@ -55,8 +55,9 @@ module "azure_relay" {
   prefix                  = "example" # <- replace
   resource_group_location = "East US" # <- replace
 
-  # Both are placeholders. There is no default to fall back on: the module
-  # looks the topic up by exactly these two values.
+  # Unlike the values above, these have no sensible stand-in: the module
+  # looks the topic up by exactly this name and resource group. Both default
+  # to null, and omitting both is valid, but that is the other example.
   event_grid_topic_name           = "example-topic"    # <- replace
   event_grid_topic_resource_group = "example-topic-rg" # <- replace
 

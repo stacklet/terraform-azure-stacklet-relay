@@ -6,9 +6,10 @@ everything else listed under Overview in the
 [module README](../../README.md).
 
 Every value a deployment has to choose is marked `# <- replace` in `main.tf`.
-The block under "Stacklet provided values" is not: those identify the Stacklet
-deployment the relay sends events to, and a real deployment hands them to the
-customer in a generated copy of that file.
+The block under "Stacklet provided values" carries no per-value marker because
+you replace it whole. Those values identify the Stacklet deployment the relay
+sends events to, and a real deployment hands them to the customer in a
+generated copy of that file.
 
 `main.tf` differs from the file a customer applies in three ways, each
 explained in a comment where it occurs. Its `source` is a relative path rather

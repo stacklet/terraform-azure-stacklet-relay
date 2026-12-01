@@ -18,7 +18,8 @@ too. See
 the full set of consequences.
 
 Everything else matches the
-[create-event-grid-topic example](../create-event-grid-topic), including the
+[create-event-grid-topic example](../create-event-grid-topic): the same
+`# <- replace` markers on every other value a deployment chooses, and the same
 three ways this file differs from what a customer applies.
 
 <!-- BEGIN_TF_DOCS -->
